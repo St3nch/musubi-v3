@@ -4,7 +4,7 @@ VedaOps institutional intelligence: evidence-backed knowledge across independent
 
 ## Current state
 
-Product authorized a new architectural discovery phase on 2026-12-03. No v3 implementation architecture, storage technology or execution profile has been selected. No implementation is admitted.
+Product authorized a new architectural discovery phase on 2026-12-03. Product reaffirmed PostgreSQL as the authoritative institutional knowledge store. Preserve accepted Product behavior and selectively reuse qualified v2 components. Redesign the native verification execution boundary to avoid the prior integration failures; prefer maintained technology and simpler supported isolation. No execution architecture or implementation is admitted yet.
 
 Preserve v1 (`../musubi`) and v2 (`../musubi-v2`) as reference repositories. V2 main at `5be569856fa63eaaed840d9532f1208b3c925f0b` contains accepted MUS2-01/02 work; MUS2-03 is unqualified. Reuse is subject to v3 architectural fit, not automatic inheritance.
 

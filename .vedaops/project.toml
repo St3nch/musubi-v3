@@ -1,0 +1,5 @@
+schema_version = 1
+id = "musubi-v3"
+name = "Musubi v3"
+mutable = true
+capabilities = ["read", "change"]

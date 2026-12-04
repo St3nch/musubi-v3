@@ -2,7 +2,7 @@
 
 CHAZ is Product Owner; ChatGPT is Steward. Direct subscription-based Codex collaboration implements bounded accepted work. Astra independently researches and reviews consequential milestones. No Paperclip, Bootie Factory or additional orchestration for this project.
 
-Read AGENTS.md and the Product and architecture documents before work. Follow the accepted VedaOps Engineering WORKFLOW.md and applicable methods in vedaops-engineering-next. Reuse reviewed v2 project-local methods when relevant; do not import an entire skill pack automatically.
+Read AGENTS.md and the Product and architecture documents before work. Follow the accepted VedaOps Engineering WORKFLOW.md and applicable methods in vedaops-engineering-next. Use the reviewed project-local methods in `.agents/skills` when relevant. These six adapted methods originate from Matt Pocock upstream `c55ee46073ed923f86ce59a5eb3b6d895095d1b7`, through Musubi v1 `913ac5207e4c8a3c76393fe58707de2f3ec324ab` and v2 `5be569856fa63eaaed840d9532f1208b3c925f0b`. V3 updates domain-modeling authority routing; other method files are unchanged from v2. Verify Codex discovery during genuine execution. Do not auto-update or import additional packs.
 
 ## First vertical slice
 

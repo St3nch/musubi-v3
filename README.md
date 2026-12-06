@@ -1,17 +1,48 @@
-# Musubi v3
+Musubi v3
 
-VedaOps institutional intelligence: evidence-backed knowledge across independent projects, with governed discovery, provenance, correction, withdrawal and native authority walkback.
+Evidence-backed institutional memory for AI-assisted engineering.
 
-## Authority
+Musubi enables AI assistants to discover, understand, and reuse institutional knowledge across independent software projects while preserving evidence, context, and source authority.
 
-- [Product](docs/product.md): purpose, requirements and boundaries.
-- [Architecture](docs/architecture.md): component and trust boundaries.
-- [Development](docs/development.md): workflow and first vertical slice.
-- [Decisions](docs/decisions.md): accepted direction and open decisions.
-- [AGENTS.md](AGENTS.md): repository governance.
+Core capabilities
 
-## Current state
+- Human-approved knowledge retention
+- Evidence provenance and material qualifications
+- Cross-project knowledge discovery
+- Versioned knowledge, corrections, and withdrawal
+- Relationships between exact knowledge revisions
+- Independent verification of native source documents
+- Read-only MCP integration
+- Human review and approval Console
 
-Architecture direction endorsed; application implementation and deployment qualification have not begun. Next: complete repository onboarding and resolve first-slice scope before Codex implementation.
+Architecture
 
-Preserve v1 (`../musubi`) and v2 (`../musubi-v2`) as reference repositories. V2 main at `5be569856fa63eaaed840d9532f1208b3c925f0b` contains accepted MUS2-01/02; MUS2-03 is unqualified. Reuse is selective.
+Musubi separates institutional knowledge, native source verification, and human approval into distinct trust boundaries.
+
+PostgreSQL provides the authoritative knowledge store and ranked full-text search. Independent MCP services expose retained knowledge and authorized Git documents without granting AI assistants direct database access or mutation authority.
+
+Technology stack
+
+- Python 3.12
+- PostgreSQL 18
+- FastMCP and Model Context Protocol
+- Psycopg and Pydantic
+- Git and Bubblewrap
+- Starlette, Uvicorn, and Jinja2
+
+Development status
+
+Musubi v3 is in active development. The core knowledge lifecycle, retrieval interfaces, native source reader, and human approval workflow have been implemented and verified in synthetic test environments.
+
+Private Console commissioning and production qualification remain in progress. The public repository currently trails the verified implementation.
+
+Documentation
+
+- "Product" (docs/product.md)
+- "Architecture" (docs/architecture.md)
+- "Development" (docs/development.md)
+- "Design decisions" (docs/decisions.md)
+
+---
+
+Part of VedaOps.

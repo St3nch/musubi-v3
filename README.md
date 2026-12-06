@@ -1,10 +1,10 @@
-Musubi v3
+# Musubi v3
 
-Evidence-backed institutional memory for AI-assisted engineering.
+**Evidence-backed institutional memory for AI-assisted engineering.**
 
 Musubi enables AI assistants to discover, understand, and reuse institutional knowledge across independent software projects while preserving evidence, context, and source authority.
 
-Core capabilities
+## Core capabilities
 
 - Human-approved knowledge retention
 - Evidence provenance and material qualifications
@@ -15,13 +15,13 @@ Core capabilities
 - Read-only MCP integration
 - Human review and approval Console
 
-Architecture
+## Architecture
 
 Musubi separates institutional knowledge, native source verification, and human approval into distinct trust boundaries.
 
 PostgreSQL provides the authoritative knowledge store and ranked full-text search. Independent MCP services expose retained knowledge and authorized Git documents without granting AI assistants direct database access or mutation authority.
 
-Technology stack
+## Technology stack
 
 - Python 3.12
 - PostgreSQL 18
@@ -30,19 +30,19 @@ Technology stack
 - Git and Bubblewrap
 - Starlette, Uvicorn, and Jinja2
 
-Development status
+## Development status
 
 Musubi v3 is in active development. The core knowledge lifecycle, retrieval interfaces, native source reader, and human approval workflow have been implemented and verified in synthetic test environments.
 
 Private Console commissioning and production qualification remain in progress. The public repository currently trails the verified implementation.
 
-Documentation
+## Documentation
 
-- "Product" (docs/product.md)
-- "Architecture" (docs/architecture.md)
-- "Development" (docs/development.md)
-- "Design decisions" (docs/decisions.md)
+- [Product](docs/product.md)
+- [Architecture](docs/architecture.md)
+- [Development](docs/development.md)
+- [Design decisions](docs/decisions.md)
 
 ---
 
-Part of VedaOps.
+Part of [VedaOps](https://vedaops.dev).
